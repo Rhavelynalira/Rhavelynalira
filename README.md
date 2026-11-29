@@ -6,36 +6,36 @@
 ---
 
 ### 🌼 About Me
-- 🎓 Informatics Management Student at **Politeknik Sriwijaya**
-- 🎨 Passionate about **designing beautiful interfaces** & **coding clean websites**
-- 🌱 Currently learning deeper: `JavaScript`, `Web Interactivity`, and `UI/UX`
-- 🌍 Dreaming to merge fashion, tradition, and tech 💫
-- 📬 Contact me at: **rhavelynalira@gmail.com**
+- Informatics Management Student at **Politeknik Sriwijaya**
+- Passionate about **designing beautiful interfaces** & **coding clean websites**
+- Currently learning deeper: `JavaScript`, `Web Interactivity`, and `UI/UX`
+- Dreaming to merge fashion, tradition, and tech 💫
+- Contact me at: **rhavelynalira@gmail.com**
 
 ---
 
-### 🛠️ Skills & Tools
+### Skills & Tools
 
-#### 💻 Languages
+#### Languages
 `HTML` `CSS` `JavaScript` `C` `C++` `Java` `Python`
 
-#### 🛠️ Tools
+#### Tools
 Figma | Visual Studio Code | GitHub | Bootstrap | Canva | Adobe Illustrator
 
 ---
 
-### 📌 Projects
+### Projects
 
-- 🎨 **Personal Web Design** (Bootstrap + HTML)  
+-  **Personal Web Design** (Bootstrap + HTML)  
   _Still in progress — will be uploaded soon!_
 
 ---
 
-### 🌸 Fun Little Facts
+### Fun Little Facts
 
 - I love songket, kebaya, and all things traditional ✨  
-- Drawing with pencil is my therapy ✏️  
-- Dream job: making web designs while listening to the rain ☔
+- Drawing with pencil is my therapy!  
+- Dream job: making web designs while listening to the rain^^
 
 ---
 
